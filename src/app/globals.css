@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --bg-app: #0d0e12;
+  --bg-panel: #14161d;
+  --bg-surface: #1b1e28;
+  --bg-elevated: #232735;
+  --border-subtle: #2b3042;
+  --border-accent: #5b45a8;
+  --accent-purple: #8b5cf6;
+  --accent-purple-bright: #a78bfa;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-mono-studio {
+  font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Custom subtle dark DAW scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101218;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e3447;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5470;
+}
+
+/* Range input styling for DAW faders/sliders */
+input[type="range"].studio-slider {
+  accent-color: #8b5cf6;
+  cursor: pointer;
+}
